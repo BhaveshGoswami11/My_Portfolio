@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bhavesh-goswami-portfolio-personalized.vercel.app/sitemap.xml
+
